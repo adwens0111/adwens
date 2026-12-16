@@ -28,5 +28,27 @@
       "url": "https://res.cloudinary.com/heffp68z/video/upload/v1796709964/adwens/product-hero/c8f3edf8e6efa9bd0de2ae2278f7a13e12c4e16e42afacc2668edabf264d1a4a.mp4",
       "poster": "https://res.cloudinary.com/heffp68z/video/upload/so_0,w_720,q_75/v1796709964/adwens/product-hero/c8f3edf8e6efa9bd0de2ae2278f7a13e12c4e16e42afacc2668edabf264d1a4a.jpg"
     }
+  },
+  "photoFits": {
+    "163408942": {
+      "b76f19cd0395b496d7b0c18e2989e815.png": {
+        "hidden": true
+      },
+      "13ef7d36d08893fccd3be4f3011dacb3.jpg": {
+        "hidden": true
+      },
+      "51d5cd3b7189ffe4a55ba6e392e80dae.png": {
+        "hidden": true
+      },
+      "d494f97db77bcf867bf8416d4b33b51f.jpg": {
+        "hidden": true
+      },
+      "27156d31d1a0faf13928eba7f3368c7c.jpg": {
+        "hidden": true
+      },
+      "cb0b57b12cc046b19b0b1c452e539b14.jpg": {
+        "hidden": true
+      }
+    }
   }
 }
